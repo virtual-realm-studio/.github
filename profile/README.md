@@ -41,7 +41,7 @@
 
 ### 官网
 
-仓库：[innovation-team-pages](https://github.com/virtual-realm-studio/innovation-team-pages)
+仓库：[innovation-team-pages](https://github.com/virtual-realm-studio/innovation-team-pages) ｜ 线上地址：<https://cxdx.dpdns.org/>
 
 创新队官网单文件静态页面（`index.html`），支持中英文切换，展示团队介绍与创意项目，并提供进入考试页面的入口。页面中的登录 / 注册弹窗仅为前端演示，不含真实账号鉴权与后端接口。
 

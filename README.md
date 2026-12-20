@@ -31,7 +31,7 @@ GitHub 会读取本仓库中的 `profile/README.md` 作为组织主页展示文�
 | --- | --- |
 | [chuangxindui-exam-system](https://github.com/virtual-realm-studio/chuangxindui-exam-system) | Windows 考试客户端及 Cloudflare Worker 更新分发服务 |
 | [innovation-team-exam](https://github.com/virtual-realm-studio/innovation-team-exam) | 创新队考试页面（线上：<https://kh.cxdx.dpdns.org/>） |
-| [innovation-team-pages](https://github.com/virtual-realm-studio/innovation-team-pages) | 创新队官网静态页面 |
+| [innovation-team-pages](https://github.com/virtual-realm-studio/innovation-team-pages) | 创新队官网静态页面（线上：<https://cxdx.dpdns.org/>） |
 | [.github](https://github.com/virtual-realm-studio/.github) | 组织主页展示仓库（本仓库） |
 
 ## 许可证
